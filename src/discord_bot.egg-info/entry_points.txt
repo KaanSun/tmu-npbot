@@ -1,0 +1,2 @@
+[console_scripts]
+discord-bot = discord_bot.main:main

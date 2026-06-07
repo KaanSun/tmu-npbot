@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/discord_bot/__init__.py
+src/discord_bot/main.py
+src/discord_bot/musicbrainz.py
+src/discord_bot/npm.py
+src/discord_bot.egg-info/PKG-INFO
+src/discord_bot.egg-info/SOURCES.txt
+src/discord_bot.egg-info/dependency_links.txt
+src/discord_bot.egg-info/entry_points.txt
+src/discord_bot.egg-info/requires.txt
+src/discord_bot.egg-info/top_level.txt
